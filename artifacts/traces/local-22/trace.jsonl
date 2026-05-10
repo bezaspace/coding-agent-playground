@@ -1,0 +1,8 @@
+{"at":"2026-05-10T08:26:30.600Z","event":"SessionStart","runId":"d661bdb1-5327-4bcd-a0d8-6f70c5055233","repo":"./eval/fixtures/local-22","task":"In app.js, replace the existing label return value so the file contains exactly \"new-22\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary.","model":"stepfun/step-3.5-flash:free"}
+{"at":"2026-05-10T08:26:44.804Z","event":"UserPromptSubmit","task":"In app.js, replace the existing label return value so the file contains exactly \"new-22\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary."}
+{"at":"2026-05-10T08:26:50.543Z","event":"PostToolUse","tool":"read_file","ok":true,"exitCode":0,"durationMs":3345,"tokenEstimate":21}
+{"at":"2026-05-10T08:26:55.885Z","event":"PostToolUse","tool":"edit_file","ok":true,"exitCode":0,"durationMs":2953,"tokenEstimate":4}
+{"at":"2026-05-10T08:27:01.087Z","event":"PostToolUse","tool":"read_file","ok":true,"exitCode":0,"durationMs":3637,"tokenEstimate":21}
+{"at":"2026-05-10T08:27:05.663Z","event":"PostToolUse","tool":"git","ok":true,"exitCode":0,"durationMs":2798,"tokenEstimate":49}
+{"at":"2026-05-10T08:27:14.007Z","event":"Stop","reason":"complete"}
+{"at":"2026-05-10T08:27:14.008Z","event":"SessionEnd","runId":"d661bdb1-5327-4bcd-a0d8-6f70c5055233","status":"complete","reason":"complete","budget":{"turnsUsed":5,"tokensUsed":8016,"requestsUsed":5,"dollarsUsed":0,"maxTurns":6,"maxTokens":200000,"maxRequests":8,"maxDollars":5,"wallClockMs":600000}}

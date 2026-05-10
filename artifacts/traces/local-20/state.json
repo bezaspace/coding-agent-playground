@@ -1,0 +1,102 @@
+{
+  "runId": "89578b9a-afb5-4508-ac89-ef5cb11825fe",
+  "startedAt": "2026-05-10T08:24:52.791Z",
+  "repo": "./eval/fixtures/local-20",
+  "task": "In README.md, replace the existing status so the file contains exactly \"status: complete\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary.",
+  "model": "stepfun/step-3.5-flash:free",
+  "plan": {
+    "goal": "In README.md, replace the existing status so the file contains exactly \"status: complete\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary.",
+    "items": [
+      {
+        "id": 1,
+        "title": "Read README.md to find current status",
+        "status": "done"
+      },
+      {
+        "id": 2,
+        "title": "Replace status with 'status: complete'",
+        "status": "done"
+      },
+      {
+        "id": 3,
+        "title": "Verify the change by reading the file",
+        "status": "done"
+      },
+      {
+        "id": 4,
+        "title": "Create dry-run PR summary",
+        "status": "done"
+      }
+    ]
+  },
+  "observations": [
+    {
+      "ok": true,
+      "tool": "read_file",
+      "args": {
+        "path": "README.md"
+      },
+      "exitCode": 0,
+      "stdout": "1: # Demo 20\n2: \n3: status: pending\n",
+      "stderr": "",
+      "truncated": false,
+      "tokenEstimate": 9,
+      "durationMs": 2914
+    },
+    {
+      "ok": true,
+      "tool": "edit_file",
+      "args": {
+        "path": "README.md",
+        "oldText": "status: pending",
+        "newText": "status: complete"
+      },
+      "exitCode": 0,
+      "stdout": "edited README.md\n",
+      "stderr": "",
+      "truncated": false,
+      "tokenEstimate": 5,
+      "durationMs": 2929
+    },
+    {
+      "ok": true,
+      "tool": "read_file",
+      "args": {
+        "path": "README.md"
+      },
+      "exitCode": 0,
+      "stdout": "1: # Demo 20\n2: \n3: status: complete\n",
+      "stderr": "",
+      "truncated": false,
+      "tokenEstimate": 10,
+      "durationMs": 3129
+    },
+    {
+      "ok": true,
+      "tool": "git",
+      "args": {
+        "action": "diff"
+      },
+      "exitCode": 0,
+      "stdout": "diff --git a/README.md b/README.md\nindex 0c85733..87df2d8 100644\n--- a/README.md\n+++ b/README.md\n@@ -1,3 +1,3 @@\n # Demo 20\n \n-status: pending\n+status: complete\n",
+      "stderr": "",
+      "truncated": false,
+      "tokenEstimate": 41,
+      "durationMs": 8793
+    }
+  ],
+  "budget": {
+    "turnsUsed": 5,
+    "tokensUsed": 7682,
+    "requestsUsed": 5,
+    "dollarsUsed": 0,
+    "maxTurns": 6,
+    "maxTokens": 200000,
+    "maxRequests": 8,
+    "maxDollars": 5,
+    "wallClockMs": 600000
+  },
+  "status": "complete",
+  "stopReason": "complete",
+  "endedAt": "2026-05-10T08:25:40.969Z"
+}

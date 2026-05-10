@@ -1,0 +1,89 @@
+{
+  "runId": "9d8fc355-0bc2-4aa8-8f71-b7f13f3fdf31",
+  "startedAt": "2026-05-10T08:14:08.412Z",
+  "repo": "./eval/fixtures/local-05",
+  "task": "In README.md, replace the existing status so the file contains exactly \"status: complete\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary.",
+  "model": "stepfun/step-3.5-flash:free",
+  "plan": {
+    "goal": "In README.md, replace the existing status so the file contains exactly \"status: complete\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary.",
+    "items": [
+      {
+        "id": 1,
+        "title": "Read README.md to find current status",
+        "status": "done"
+      },
+      {
+        "id": 2,
+        "title": "Replace status value with 'status: complete'",
+        "status": "done"
+      },
+      {
+        "id": 3,
+        "title": "Verify the change by reading the file",
+        "status": "done"
+      },
+      {
+        "id": 4,
+        "title": "Prepare dry-run PR summary",
+        "status": "done"
+      }
+    ]
+  },
+  "observations": [
+    {
+      "ok": true,
+      "tool": "read_file",
+      "args": {
+        "path": "README.md"
+      },
+      "exitCode": 0,
+      "stdout": "1: # Demo 5\n2: \n3: status: pending\n",
+      "stderr": "",
+      "truncated": false,
+      "tokenEstimate": 9,
+      "durationMs": 2865
+    },
+    {
+      "ok": true,
+      "tool": "edit_file",
+      "args": {
+        "path": "README.md",
+        "oldText": "status: pending",
+        "newText": "status: complete"
+      },
+      "exitCode": 0,
+      "stdout": "edited README.md\n",
+      "stderr": "",
+      "truncated": false,
+      "tokenEstimate": 5,
+      "durationMs": 3105
+    },
+    {
+      "ok": true,
+      "tool": "read_file",
+      "args": {
+        "path": "README.md"
+      },
+      "exitCode": 0,
+      "stdout": "1: # Demo 5\n2: \n3: status: complete\n",
+      "stderr": "",
+      "truncated": false,
+      "tokenEstimate": 9,
+      "durationMs": 3170
+    }
+  ],
+  "budget": {
+    "turnsUsed": 4,
+    "tokensUsed": 5052,
+    "requestsUsed": 4,
+    "dollarsUsed": 0,
+    "maxTurns": 6,
+    "maxTokens": 200000,
+    "maxRequests": 8,
+    "maxDollars": 5,
+    "wallClockMs": 600000
+  },
+  "status": "complete",
+  "stopReason": "complete",
+  "endedAt": "2026-05-10T08:14:45.116Z"
+}

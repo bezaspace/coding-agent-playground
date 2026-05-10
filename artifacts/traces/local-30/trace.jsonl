@@ -1,0 +1,8 @@
+{"at":"2026-05-10T08:32:34.396Z","event":"SessionStart","runId":"f5e764c3-fb09-4feb-b1a0-27422da511b2","repo":"./eval/fixtures/local-30","task":"In README.md, replace the existing status so the file contains exactly \"status: complete\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary.","model":"stepfun/step-3.5-flash:free"}
+{"at":"2026-05-10T08:32:48.097Z","event":"UserPromptSubmit","task":"In README.md, replace the existing status so the file contains exactly \"status: complete\" instead of the old value. Verify by reading the file, then finish with a dry-run PR summary."}
+{"at":"2026-05-10T08:32:52.997Z","event":"PostToolUse","tool":"read_file","ok":true,"exitCode":0,"durationMs":2985,"tokenEstimate":9}
+{"at":"2026-05-10T08:32:57.839Z","event":"PostToolUse","tool":"edit_file","ok":true,"exitCode":0,"durationMs":2974,"tokenEstimate":5}
+{"at":"2026-05-10T08:33:02.554Z","event":"PostToolUse","tool":"read_file","ok":true,"exitCode":0,"durationMs":3179,"tokenEstimate":10}
+{"at":"2026-05-10T08:33:08.142Z","event":"PostToolUse","tool":"git","ok":true,"exitCode":0,"durationMs":2974,"tokenEstimate":41}
+{"at":"2026-05-10T08:33:17.486Z","event":"Stop","reason":"complete"}
+{"at":"2026-05-10T08:33:17.487Z","event":"SessionEnd","runId":"f5e764c3-fb09-4feb-b1a0-27422da511b2","status":"complete","reason":"complete","budget":{"turnsUsed":5,"tokensUsed":7737,"requestsUsed":5,"dollarsUsed":0,"maxTurns":6,"maxTokens":200000,"maxRequests":8,"maxDollars":5,"wallClockMs":600000}}
