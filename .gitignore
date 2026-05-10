@@ -1,0 +1,9 @@
+node_modules/
+.env
+.agent/
+.codex/
+skills-manifest.tsv
+skills-selection.md
+dist/
+coverage/
+*.log
