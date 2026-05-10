@@ -1,0 +1,10 @@
+diff --git a/app.py b/app.py
+index e340f2e..d846900 100644
+--- a/app.py
++++ b/app.py
+@@ -1,4 +1,4 @@
+ def label():
+-    return "old-18"
++    return "new-18"
+ 
+ print(label())

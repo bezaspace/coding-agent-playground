@@ -1,0 +1,10 @@
+diff --git a/app.js b/app.js
+index 43fd4d4..c0fc673 100644
+--- a/app.js
++++ b/app.js
+@@ -1,4 +1,4 @@
+ export function label() {
+-  return "old-14";
++  return "new-14";
+ }
+ console.log(label());

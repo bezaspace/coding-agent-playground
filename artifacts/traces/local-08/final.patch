@@ -1,0 +1,10 @@
+diff --git a/app.js b/app.js
+index 64eb6f5..9469564 100644
+--- a/app.js
++++ b/app.js
+@@ -1,4 +1,4 @@
+ export function label() {
+-  return "old-8";
++  return "new-8";
+ }
+ console.log(label());
